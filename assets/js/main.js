@@ -67,10 +67,26 @@
     });
   }
 
-  // Animasi: GSAP + ScrollTrigger bila tersedia; jika tidak, tampilkan langsung
+  // Animasi: GSAP + ScrollTrigger bila berhasil dimuat dari CDN;
+  // bila tidak, fallback IntersectionObserver. Konten tetap tampil tanpa JS.
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els = document.querySelectorAll('[data-reveal]');
-  if (reduce || !('IntersectionObserver' in window)) {
+  if (reduce) {
+    els.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  if (window.gsap && window.ScrollTrigger) {
+    window.gsap.registerPlugin(window.ScrollTrigger);
+    els.forEach(function (el) {
+      var isHero = !!el.closest('.hero');
+      window.gsap.fromTo(el,
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', delay: isHero ? 0.1 : 0,
+          scrollTrigger: isHero ? undefined : { trigger: el, start: 'top 88%', once: true } });
+    });
+    return;
+  }
+  if (!('IntersectionObserver' in window)) {
     els.forEach(function (el) { el.classList.add('in'); });
     return;
   }

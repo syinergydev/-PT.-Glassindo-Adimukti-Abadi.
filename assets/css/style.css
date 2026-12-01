@@ -3,7 +3,7 @@
   --ink:#23272b; --ink-2:#4a5057; --muted:#6b7178;
   --brand:#7a5f4a; --brand-dark:#5f4a39; --accent:#c9a24a;
   --bg:#ffffff; --bg-alt:#f6f4f1; --line:#e6e2dd;
-  --wa:#1f8f4e;
+  --wa:#17773f;
   --radius:10px; --container:1200px;
   --font:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -31,7 +31,7 @@ section{padding:88px 0}
 .btn-primary{background:var(--ink);color:#fff}
 .btn-primary:hover{background:#000;transform:translateY(-1px)}
 .btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{background:#17773f;transform:translateY(-1px)}
+.btn-wa:hover{background:#125f33;transform:translateY(-1px)}
 .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-ghost:hover{background:var(--ink);color:#fff}
 .btn svg{width:18px;height:18px;flex:none}
