@@ -203,3 +203,39 @@ form.rfq .hint{font-size:.82rem;color:var(--muted);margin-top:6px}
   .js [data-reveal]{opacity:1;transform:none}
 }
 .spec-line{font-size:.82rem;color:var(--muted);margin:0 0 4px;font-weight:500}
+
+/* ===== v3: hero full-bleed ===== */
+.hero-full{position:relative;min-height:min(94vh,860px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#1d2023}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,20,22,.82) 0%,rgba(18,20,22,.5) 42%,rgba(18,20,22,.08) 100%)}
+.hero-inner{position:relative;z-index:1;padding-top:120px;padding-bottom:120px}
+.hero-copy{max-width:600px}
+.hero-full h1{color:#fff;font-size:clamp(2.2rem,4.8vw,3.9rem);margin-bottom:20px}
+.hero-full .lead{color:#e6eaee}
+.hero-full .eyebrow{color:#e6cfa6}
+.hero-full .btn-ghost{border-color:#fff;color:#fff}
+.hero-full .btn-ghost:hover{background:#fff;color:var(--ink)}
+.hero-full .btn-primary{background:#fff;color:var(--ink)}
+.hero-full .btn-primary:hover{background:#f1efec}
+@media (max-width:760px){
+  .hero-full{min-height:auto;align-items:flex-end}
+  .hero-full .hero-bg{object-position:center 30%}
+  .hero-full::after{background:linear-gradient(180deg,rgba(18,20,22,.1) 0%,rgba(18,20,22,.55) 45%,rgba(18,20,22,.9) 100%)}
+  .hero-inner{padding-top:300px;padding-bottom:56px}
+}
+/* ===== v3: logo sosial media ===== */
+.social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.social a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.06);color:#e9edf1;text-decoration:none;transition:background .2s ease}
+.social a:hover{background:rgba(255,255,255,.14)}
+.social .sico{width:34px;height:34px;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none;padding:4px}
+.social .sico img,.social .sico svg{width:26px;height:26px;display:block}
+.social b{display:block;font-size:.92rem;font-weight:600;color:#fff;line-height:1.3}
+.social small{display:block;font-size:.8rem;color:#aeb6bf;line-height:1.3}
+.pill-tp{font-size:.62rem;font-weight:700;color:#03ac0e;letter-spacing:-.01em}
+@media (max-width:520px){.social{grid-template-columns:1fr}}
+/* ===== v3: ikon logo di halaman kontak ===== */
+.ico-logo{background:#fff;padding:6px}
+.ico-logo img,.ico-logo svg{width:26px;height:26px;display:block}
+.ico-logo .pill-tp{font-size:.7rem}
+.social small{overflow-wrap:anywhere}
+.mono-tp{font-weight:800;color:#03ac0e;font-size:1.15rem;line-height:1}

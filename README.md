@@ -19,7 +19,7 @@ lalu buka http://localhost:8000
 - `assets/prod/` — foto produk (diambil dari katalog PDF)
 
 ## Mengubah konten
-- Nomor WhatsApp dan pesan otomatis: cari `wa.me/6281234574523` pada HTML. Setiap halaman memiliki pesan sendiri di parameter `text`.
+- Nomor WhatsApp dan pesan otomatis: didefinisikan sebagai `WA_NUM` dan `MSG_*` di sumber generator (jika memakai `build.py`). Pada HTML, cari `wa.me/6281234574523`.
 - Alamat dan sosial media: cari "Jl. Kartini" dan URL sosial di setiap halaman, atau gunakan footer dan `kontak.html`.
 
 ## Sebelum publikasi
